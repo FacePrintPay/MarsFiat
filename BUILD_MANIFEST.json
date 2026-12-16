@@ -1,0 +1,11 @@
+{
+  "node": "MarsFiat",
+  "repo": "FacePrintPay/MarsFiat",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/MarsFiat_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 14,
+  "ts": "2026-12-16T12:58:17Z"
+}
